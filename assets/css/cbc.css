@@ -201,7 +201,8 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}::selectio
 .person__n{font-family:var(--fd);font-weight:600;color:var(--ink);font-size:1.08rem}
 .person__r{color:var(--blue);font-weight:600;font-size:.82rem;margin-top:2px}
 .person__l{font-family:var(--fm);font-size:.72rem;color:var(--muted);margin-top:2px}
-@media(min-width:901px){.lead__grid:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,1fr);max-width:900px;margin-left:auto;margin-right:auto}}
+@media(min-width:901px){.lead__grid:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,1fr);max-width:600px;margin-left:auto;margin-right:auto}
+.lead__grid:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,1fr);max-width:900px;margin-left:auto;margin-right:auto}}
 @media(max-width:900px){.lead__grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.lead__grid{grid-template-columns:1fr;max-width:340px;margin:0 auto}}
 
